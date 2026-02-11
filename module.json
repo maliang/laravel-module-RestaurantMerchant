@@ -1,0 +1,24 @@
+{
+    "name": "RestaurantMerchant",
+    "alias": "restaurantmerchant",
+    "description": "餐饮商户后台模块",
+    "keywords": ["merchant", "restaurant", "backend"],
+    "version": "1.0.0",
+    "type": "business",
+    "priority": 0,
+    "source": "local",
+    "market_id": null,
+    "repository": null,
+    "requires": ["Commerce", "Restaurant"],
+    "license": {
+        "type": "free",
+        "key": null,
+        "domains": null,
+        "expires_at": null
+    },
+    "providers": [
+        "Modules\\RestaurantMerchant\\Providers\\RestaurantMerchantServiceProvider",
+        "Modules\\RestaurantMerchant\\Providers\\RouteServiceProvider"
+    ],
+    "files": []
+}
